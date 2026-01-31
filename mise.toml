@@ -1,0 +1,9 @@
+[tools]
+python = "3.13"
+uv = "latest"
+
+[env]
+_.file = '.env'
+JIRA_URL = { required = true }
+JIRA_TOKEN = { required = true }
+

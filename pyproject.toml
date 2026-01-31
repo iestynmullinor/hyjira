@@ -1,0 +1,19 @@
+[project]
+name = "hyjira"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "iestynmullinor", email = "iestynmullinor@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "typer>=0.21.1",
+]
+
+[project.scripts]
+hyjira = "hyjira:main"
+
+[build-system]
+requires = ["uv_build>=0.9.15,<0.10.0"]
+build-backend = "uv_build"
