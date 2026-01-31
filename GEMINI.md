@@ -20,4 +20,6 @@ Because this is a project dedicated to my learning, I do NOT want you to make an
 
 Whenever I ask, a general question about how I'm doing (e.g. "Give me a quick update"), check the files I've been editing by looking at the uncommitted changes are, and review the code in those files. This means you have explicit permission to run `git status`, but NO other git commmands at any time.
 
+Also, I commit quite regularly, so whenever I ask about the part I'm working on right now, you can infer this from a `git diff HEAD`.
+
 I may also ask you at times for a review of the whole project, but I'll make it clear when I do (e.g. "Give me an overall review of the project so far").
